@@ -1,1 +1,57 @@
+Задание 1
+import math
 
+mesto = int(input('Введите номер вашего места:'))
+kupe = math.ceil(mesto / 4)
+
+print("номер вашего купе:"kupe)
+Задание 1.1
+import math
+
+mesta_kupe = 4
+
+mesto = int(input('Введите номер вашего места:'))
+kupe = math.ceil(mesto / mesta_kupe)
+
+print("номер вашего купе:"kupe)
+Задание 2
+import math
+
+x1 = int(input())
+x2 = int(input())
+y1 = int(input())
+y2 = int(input())
+
+p = sqrt((x1-x2)**2+(y1-y2)**2)
+print(p)
+Задание 2.1
+import math
+
+x1,y1 = map(float, input('Введите координатый прервой точки (x,y):').split())
+x2,y2 = map(float, input('Введите координатый второй точки (x,y):').split())
+
+p = sqrt((x1-x2)**2+(y1-y2)**2)
+print("Расстояние между координатами:"distance)
+Задание 2.2
+import math
+
+x1,y1 = map(float, input('Введите координатый прервой точки (x,y):').split())
+x2,y2 = map(float, input('Введите координатый второй точки (x,y):').split())
+
+distance = math.sqrt((x1-x2)**2+(y1-y2)**2)
+
+print(f'Расстояние между координатами:0 {distance: .2f} см')
+Задание 3
+import math
+
+def tochki(x1, y1, x2, y2):
+    distance = math.sqrt((x1 - x2) ** 2 + (y1 - y2) ** 2)
+    return distance
+
+x1, y1 = map(float, input('Введите координатый прервой точки (x,y):').split())
+x2, y2 = map(float, input('Введите координатый второй точки (x,y):').split())
+
+
+print(f'Расстояние между координатами: {tochki(x1, y1, x2, y2): .2f} см')
+
+print(f'Расстояние между координатами: {tochki(x1, y1, x2, y2): .2f} см')
